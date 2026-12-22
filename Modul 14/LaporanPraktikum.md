@@ -471,7 +471,7 @@ void PrintBFS(Graph G, adrNode N);
 ```
 Kode ini berisi deklarasi ADT Graph tidak berarah dengan representasi multi linked list. Terdapat dua tipe pointer, yaitu adrNode (menunjuk elemen simpul) dan adrEdge (menunjuk elemen sisi). Struct ElmNode menyimpan info bertipe char, penanda visited, pointer firstEdge ke list sisi miliknya, serta pointer Next ke simpul berikutnya. Struct ElmEdge menyimpan pointer Node ke simpul tujuan dan pointer Next ke sisi berikutnya. Karena setiap simpul memiliki list sisinya sendiri, struktur ini membentuk multi linked list. Struct Graph hanya menyimpan first, yaitu simpul pertama. Fungsi dan prosedur dikelompokkan menjadi pembuatan graph, penambahan dan penghubungan simpul, menampilkan isi graph, fungsi bantu (pencarian simpul dan reset penanda), serta penelusuran DFS dan BFS. Include guard GRAPH_H_INCLUDED mencegah header di-include lebih dari satu kali.
 
-## mll.cpp
+## graph.cpp
 
 ```C++
 
