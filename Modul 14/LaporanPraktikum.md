@@ -622,7 +622,7 @@ Kode ini berisi program utama untuk menguji ADT Graph. Program membuat graph kos
 
 ##### Output 1
 
-![Screenshot Output Unguided]()
+![Screenshot Output Unguided](https://github.com/imrtn/Modul-14/blob/7d5352363b23dcdbb60fc6552f9576594968f9d2/Modul%2014/Output/main.png)
 
 
 ## Kesimpulan
