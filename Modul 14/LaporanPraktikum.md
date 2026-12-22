@@ -8,7 +8,7 @@ Graph adalah himpunan tidak kosong yang terdiri dari simpul (node atau vertex) d
 
 **A. Jenis - jenis graph**
 
-Graph Berarah (Directed Graph). Pada graph berarah, setiap sisinya mempunyai arah. Jika simpul A terhubung ke simpul B, belum tentu B terhubung ke A. [1][2] journal.uii.ac.id
+Graph Berarah (Directed Graph). Pada graph berarah, setiap sisinya mempunyai arah. Jika simpul A terhubung ke simpul B, belum tentu B terhubung ke A. [1][2]
 
 Graph Tidak Berarah (Undirected Graph). Sisi pada graph ini tidak memiliki arah, sehingga hubungan antara A dan B berlaku dua arah. [1][2]
 
